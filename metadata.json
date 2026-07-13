@@ -1,0 +1,6 @@
+{
+  "name": "Pendataan Lab Komputer",
+  "description": "Aplikasi pendataan laboratorium komputer berbasis android dengan arsitektur MVVM, fungsionalitas CRUD, registrasi dan login.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
